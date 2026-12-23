@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Appointment &amp; Contact — Ayurviveka Marma Chikitsa Kendra</title>
+  <meta name="description" content="Book an Ayurvedic marma therapy consultation with Dr. Prashanth D (BAMS, CCMC) in Bengaluru. Open Mon–Sat, 10 AM–1 PM &amp; 5 PM–8 PM.">
+  <meta name="theme-color" content="#17401C">
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="Ayurviveka Marma Chikitsa Kendra Home">
+        <img src="assets/images/ayurviveka-logo.png" alt="Ayurviveka — Live Life with Wisdom" class="brand-logo" width="1506" height="701">
+        <div class="brand-text">
+          <span class="brand-name-en">Ayurviveka Marma Chikitsa Kendra</span>
+          <span class="brand-name-kn">ಆಯುರ್ವಿವೇಕ ಮರ್ಮ ಚಿಕಿತ್ಸಾ ಕೇಂದ್ರ</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary" class="primary-nav">
+        <a href="index.html" class="nav-link" data-i18n-kn="ಮುಖಪುಟ">Home</a>
+        <a href="about-marma.html" class="nav-link" data-i18n-kn="ಮರ್ಮದ ಬಗ್ಗೆ">About Marma</a>
+        <a href="services.html" class="nav-link" data-i18n-kn="ಸೇವೆಗಳು">Services</a>
+        <a href="index.html#doctor" class="nav-link" data-i18n-kn="ವೈದ್ಯರು">Doctor</a>
+        <a href="contact.html" class="nav-link is-active" aria-current="page" data-i18n-kn="ಸಂಪರ್ಕ">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="lang-toggle" type="button" class="lang-toggle" aria-label="Toggle English or Kannada" aria-pressed="false">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/>
+            <path d="m22 22-5-10-5 10"/><path d="M14 18h6"/>
+          </svg>
+          <span id="lang-label">EN / ಕನ್ನಡ</span>
+        </button>
+
+        <a href="#booking-form" class="btn btn-primary btn-primary-sm header-cta">
+          <span data-i18n-kn="ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್ ಬುಕ್ ಮಾಡಿ">Book Appointment</span>
+        </a>
+
+        <button id="menu-toggle" type="button" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg data-menu-icon="open" class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/>
+          </svg>
+          <svg data-menu-icon="close" hidden class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18"/><line x1="6" y1="18" x2="18" y2="6"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-nav" hidden aria-label="Mobile Primary" class="mobile-nav">
+      <a href="index.html" class="mobile-nav-link" data-i18n-kn="ಮುಖಪುಟ">Home</a>
+      <a href="about-marma.html" class="mobile-nav-link" data-i18n-kn="ಮರ್ಮದ ಬಗ್ಗೆ">About Marma</a>
+      <a href="services.html" class="mobile-nav-link" data-i18n-kn="ಸೇವೆಗಳು">Services</a>
+      <a href="index.html#doctor" class="mobile-nav-link" data-i18n-kn="ವೈದ್ಯರು">Doctor</a>
+      <a href="contact.html" class="mobile-nav-link is-active" aria-current="page" data-i18n-kn="ಸಂಪರ್ಕ ಮತ್ತು ಬುಕಿಂಗ್">Contact &amp; Book</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- Page Intro -->
+    <section class="band-cream band-bordered section-py">
+      <div class="container content-stack" style="gap: 14px;">
+        <h1 class="text-display-lg" data-i18n-kn="ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್ ಮತ್ತು ಸಂಪರ್ಕ">Book an Appointment &amp; Contact</h1>
+        <p class="text-body-lg max-prose">
+          Schedule a consultation with Dr. Prashanth D (BAMS, CCMC) or reach the clinic directly by phone or WhatsApp.
+        </p>
+      </div>
+    </section>
+
+    <!-- Main Form + Direct Contact & Map Grid -->
+    <section class="band-sage section-py">
+      <div class="container contact-grid">
+
+        <!-- Booking Form Card -->
+        <div class="form-card">
+          <div class="content-stack" style="gap: 6px;">
+            <h2 class="text-headline-md" data-i18n-kn="ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್‌ಗೆ ವಿನಂತಿಸಿ">Request an Appointment</h2>
+            <p class="text-body-sm">Open Monday–Saturday (10 AM–1 PM &amp; 5 PM–8 PM). Closed on Sundays.</p>
+          </div>
+
+          <form id="booking-form" class="booking-form">
+            <label class="field" for="patient-name">
+              <span class="field-label">Full Name</span>
+              <input id="patient-name" name="name" type="text" required autocomplete="name" placeholder="Enter your full name" class="input-control">
+            </label>
+
+            <label class="field" for="patient-phone">
+              <span class="field-label">Phone Number</span>
+              <div class="input-icon-wrap">
+                <svg class="icon icon-md input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                <input id="patient-phone" name="phone" type="tel" required inputmode="tel" autocomplete="tel" placeholder="+91 98765 43210" class="input-control has-icon">
+              </div>
+            </label>
+
+            <label class="field" for="concern-select">
+              <span class="field-label">Concern / Service</span>
+              <select id="concern-select" name="concern" required class="input-control">
+                <option value="Pain Management">Pain Management</option>
+                <option value="Mental Health">Mental Health</option>
+                <option value="Digital Detox">Digital Detox</option>
+                <option value="Preventive Health">Preventive Health</option>
+              </select>
+            </label>
+
+            <div class="form-row-2">
+              <label class="field" for="preferred-date">
+                <span class="field-label">Preferred Date (Mon–Sat)</span>
+                <input id="preferred-date" name="date" type="date" required class="input-control">
+                <span id="sunday-note" hidden role="alert" class="field-error">
+                  Clinic is closed on Sundays. Please pick Monday–Saturday.
+                </span>
+              </label>
+
+              <label class="field" for="time-slot">
+                <span class="field-label">Preferred Time Slot</span>
+                <select id="time-slot" name="slot" required class="input-control">
+                  <option value="10 AM–1 PM">Morning: 10 AM – 1 PM</option>
+                  <option value="5 PM–8 PM">Evening: 5 PM – 8 PM</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="pt-1">
+              <button type="submit" class="btn btn-primary btn-block-mobile">
+                <span>Request Appointment</span>
+              </button>
+            </div>
+
+            <div id="booking-confirmation" hidden role="status" aria-live="polite" class="confirmation-box">
+              <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/>
+              </svg>
+              <div class="confirmation-body">
+                <p class="text-body-md text-primary">
+                  Thank you. Your appointment request has been noted. Our clinic desk will confirm your slot via call or WhatsApp (+91 91875 49118).
+                </p>
+                <p id="confirmation-summary" class="confirmation-summary"></p>
+                <a id="confirmation-whatsapp" href="https://wa.me/919187549118" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-primary-sm" style="align-self: flex-start;">
+                  <span>Send Details on WhatsApp</span>
+                </a>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <!-- Direct Contact & Map Sidebar -->
+        <div class="contact-sidebar">
+          <div class="info-card">
+            <h2 class="text-title-lg" data-i18n-kn="ನೇರ ಸಂಪರ್ಕ">Direct Contact</h2>
+
+            <a href="tel:+919187549118" class="direct-tile direct-tile-sage">
+              <div class="direct-tile-left">
+                <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                <div class="direct-tile-text">
+                  <span class="text-label-md">Click to Call</span>
+                  <span class="text-body-md text-primary tabular-nums">+91 91875 49118</span>
+                </div>
+              </div>
+              <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+              </svg>
+            </a>
+
+            <a href="https://wa.me/919187549118" target="_blank" rel="noopener noreferrer" class="direct-tile direct-tile-whatsapp">
+              <div class="direct-tile-left">
+                <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                </svg>
+                <div class="direct-tile-text">
+                  <span class="text-label-md">WhatsApp Clinic Desk</span>
+                  <span class="text-body-sm" style="color: var(--on-whatsapp-green);">Message for appointments &amp; directions</span>
+                </div>
+              </div>
+              <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+
+          <div id="map" class="info-card">
+            <h2 class="text-title-lg" data-i18n-kn="ಚಿಕಿತ್ಸಾಲಯದ ವಿಳಾಸ ಮತ್ತು ನಕ್ಷೆ">Clinic Address &amp; Map</h2>
+            <p class="text-body-md">
+              Ayurviveka Marma Chikitsa Kendra, Bengaluru, Karnataka<br>
+              Mon–Sat: 10 AM – 1 PM &amp; 5 PM – 8 PM (Sunday Closed)
+            </p>
+            <a href="https://maps.google.com/?q=Ayurviveka+Marma+Chikitsa+Kendra+Bengaluru+Karnataka" target="_blank" rel="noopener noreferrer" class="map-card-box" aria-label="Open Ayurviveka Marma Chikitsa Kendra location in Google Maps">
+              <svg class="icon icon-pin-lg text-burnt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+              </svg>
+              <span class="text-title-md">Ayurviveka Marma Chikitsa Kendra</span>
+              <span class="text-body-sm">Bengaluru, Karnataka • www.ayurviveka.com</span>
+              <span class="map-open-label">
+                <span>Open in Google Maps</span>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h2 class="footer-title">Ayurviveka Marma Chikitsa Kendra</h2>
+        <p class="footer-kannada">ಆಯುರ್ವಿವೇಕ ಮರ್ಮ ಚಿಕಿತ್ಸಾ ಕೇಂದ್ರ</p>
+        <p class="footer-text">Live Life with Wisdom — Classical Ayurveda &amp; Marma Therapy in Bengaluru.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Address &amp; Contact</h3>
+        <p class="footer-text">Ayurviveka Marma Chikitsa Kendra, Bengaluru, Karnataka</p>
+        <a href="tel:+919187549118" class="footer-link tabular-nums">+91 91875 49118</a>
+        <a href="https://www.ayurviveka.com" class="footer-link" target="_blank" rel="noopener noreferrer">www.ayurviveka.com</a>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Clinic Location</h3>
+        <div class="footer-map-pill">
+          <div class="footer-map-left">
+            <svg class="icon icon-md text-burnt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+            </svg>
+            <span>Bengaluru Clinic Map</span>
+          </div>
+          <a href="#map" class="footer-map-link">View Map</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button (Tablet & Desktop) -->
+  <a href="https://wa.me/919187549118" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="whatsapp-fab">
+    <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <!-- Fixed Mobile Bottom Action Bar -->
+  <nav aria-label="Quick clinic actions" class="mobile-bottom-bar">
+    <a href="tel:+919187549118" class="bar-action bar-call">
+      <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      <span>Call</span>
+    </a>
+    <a href="https://wa.me/919187549118" target="_blank" rel="noopener noreferrer" class="bar-action bar-whatsapp">
+      <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+      </svg>
+      <span>WhatsApp</span>
+    </a>
+    <a href="#booking-form" class="bar-action bar-book">
+      <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
+      </svg>
+      <span>Book</span>
+    </a>
+  </nav>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

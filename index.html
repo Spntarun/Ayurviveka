@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ayurviveka Marma Chikitsa Kendra — Natural Care for Pain, Stress &amp; Well-Being</title>
+  <meta name="description" content="Ayurviveka Marma Chikitsa Kendra (Bengaluru) offers gentle, non-invasive Ayurvedic marma therapy for pain management, mental health, digital detox, and preventive care with Dr. Prashanth D, BAMS, CCMC.">
+  <meta name="theme-color" content="#17401C">
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>
+    (function () {
+      try {
+        var force = window.location.search.indexOf('intro=1') !== -1;
+        var seen = sessionStorage.getItem('ayurviveka_intro_seen') === '1';
+        if (!force && seen) {
+          document.documentElement.classList.add('intro-skipped');
+        } else {
+          document.documentElement.classList.add('intro-active');
+        }
+      } catch (e) {
+        document.documentElement.classList.add('intro-active');
+      }
+    })();
+  </script>
+</head>
+<body>
+  <!-- Full-Screen Video Intro Overlay -->
+  <div id="intro-overlay" class="intro-overlay" role="dialog" aria-modal="true" aria-label="Ayurviveka welcome intro">
+    <video id="intro-video" class="intro-video" src="Deskintro.mp4" autoplay muted playsinline webkit-playsinline preload="auto"></video>
+
+    <div class="intro-controls-top">
+      <button id="intro-skip" type="button" class="intro-pill intro-skip">
+        <span>Skip Intro</span>
+        <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="intro-controls-bottom">
+      <button id="intro-sound" type="button" class="intro-pill intro-sound" aria-label="Unmute intro audio" aria-pressed="false">
+        <svg data-sound-icon="muted" class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+          <line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/>
+        </svg>
+        <svg data-sound-icon="unmuted" hidden class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+          <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+        </svg>
+        <span id="intro-sound-label">Sound On</span>
+      </button>
+    </div>
+
+    <div class="intro-progress" aria-hidden="true">
+      <div id="intro-progress-bar" class="intro-progress-bar"></div>
+    </div>
+  </div>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- 1. Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="Ayurviveka Marma Chikitsa Kendra Home">
+        <img src="assets/images/ayurviveka-logo.png" alt="Ayurviveka — Live Life with Wisdom" class="brand-logo" width="1506" height="701">
+        <div class="brand-text">
+          <span class="brand-name-en">Ayurviveka Marma Chikitsa Kendra</span>
+          <span class="brand-name-kn">ಆಯುರ್ವಿವೇಕ ಮರ್ಮ ಚಿಕಿತ್ಸಾ ಕೇಂದ್ರ</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary" class="primary-nav">
+        <a href="index.html" class="nav-link is-active" aria-current="page" data-i18n-kn="ಮುಖಪುಟ">Home</a>
+        <a href="about-marma.html" class="nav-link" data-i18n-kn="ಮರ್ಮದ ಬಗ್ಗೆ">About Marma</a>
+        <a href="services.html" class="nav-link" data-i18n-kn="ಸೇವೆಗಳು">Services</a>
+        <a href="#doctor" class="nav-link" data-i18n-kn="ವೈದ್ಯರು">Doctor</a>
+        <a href="contact.html" class="nav-link" data-i18n-kn="ಸಂಪರ್ಕ">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="lang-toggle" type="button" class="lang-toggle" aria-label="Toggle English or Kannada" aria-pressed="false">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/>
+            <path d="m22 22-5-10-5 10"/><path d="M14 18h6"/>
+          </svg>
+          <span id="lang-label">EN / ಕನ್ನಡ</span>
+        </button>
+
+        <a href="contact.html" class="btn btn-primary btn-primary-sm header-cta">
+          <span data-i18n-kn="ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್ ಬುಕ್ ಮಾಡಿ">Book Appointment</span>
+        </a>
+
+        <button id="menu-toggle" type="button" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg data-menu-icon="open" class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/>
+          </svg>
+          <svg data-menu-icon="close" hidden class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18"/><line x1="6" y1="18" x2="18" y2="6"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-nav" hidden aria-label="Mobile Primary" class="mobile-nav">
+      <a href="index.html" class="mobile-nav-link is-active" aria-current="page" data-i18n-kn="ಮುಖಪುಟ">Home</a>
+      <a href="about-marma.html" class="mobile-nav-link" data-i18n-kn="ಮರ್ಮದ ಬಗ್ಗೆ">About Marma</a>
+      <a href="services.html" class="mobile-nav-link" data-i18n-kn="ಸೇವೆಗಳು">Services</a>
+      <a href="#doctor" class="mobile-nav-link" data-i18n-kn="ವೈದ್ಯರು">Doctor</a>
+      <a href="contact.html" class="mobile-nav-link" data-i18n-kn="ಸಂಪರ್ಕ ಮತ್ತು ಬುಕಿಂಗ್">Contact &amp; Book</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- 2. Hero Section -->
+    <section class="hero section-py-lg">
+      <!-- Subtle leaf & marma-point line motif -->
+      <svg aria-hidden="true" class="hero-motif" viewBox="0 0 200 200" fill="none">
+        <path d="M160 20C100 30 50 80 40 160C110 150 155 100 160 20Z" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M40 160C80 120 120 75 160 20" stroke="currentColor" stroke-width="1"/>
+        <circle cx="100" cy="95" r="4" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="130" cy="60" r="3" stroke="currentColor" stroke-width="1.5"/>
+      </svg>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="location-pill">
+            <span class="location-dot" aria-hidden="true"></span>
+            <span data-i18n-kn="ಆಯುರ್ವಿವೇಕ ಮರ್ಮ ಚಿಕಿತ್ಸಾ ಕೇಂದ್ರ • ಬೆಂಗಳೂರು">Ayurviveka Marma Chikitsa Kendra • Bengaluru</span>
+          </div>
+
+          <h1 class="text-display-lg" data-i18n-kn="ನೋವು, ಒತ್ತಡ ಮತ್ತು ಸಮಗ್ರ ಆರೋಗ್ಯಕ್ಕಾಗಿ ನೈಸರ್ಗಿಕ ಮರ್ಮ ಚಿಕಿತ್ಸೆ">
+            Natural care for pain, stress and well-being
+          </h1>
+
+          <p class="text-body-lg max-prose" data-i18n-kn="ಬುದ್ಧಿವಂತಿಕೆಯಿಂದ ಜೀವನ ನಡೆಸಿ — ಡಾ. ಪ್ರಶಾಂತ್ ಡಿ (BAMS, CCMC) ಅವರ ಮಾರ್ಗದರ್ಶನದಲ್ಲಿ ಸೌಮ್ಯ ಮತ್ತು ವೈಜ್ಞಾನಿಕ ಮರ್ಮ ಚಿಕಿತ್ಸೆ.">
+            Live Life with Wisdom. Gentle, non-invasive Ayurvedic marma therapy guided by clinical consultation with Dr. Prashanth D, BAMS, CCMC.
+          </p>
+
+          <div class="hero-actions">
+            <a href="contact.html" class="btn btn-primary btn-block-mobile">
+              <span data-i18n-kn="ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್ ಬುಕ್ ಮಾಡಿ">Book Appointment</span>
+            </a>
+
+            <a href="tel:+919187549118" class="btn btn-secondary btn-block-mobile tabular-nums">
+              <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <span>Call +91 91875 49118</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="media-frame">
+          <img src="assets/images/hero-marma.jpg" alt="Gentle Ayurveda marma therapy session at Ayurviveka clinic in Bengaluru" class="hero-img" width="1200" height="896">
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Four Service Cards (Light Sage Band) -->
+    <section class="band-sage section-py">
+      <div class="container">
+        <div class="section-head-row">
+          <div class="section-head-copy">
+            <h2 class="text-headline-lg" data-i18n-kn="ನಮ್ಮ ಚಿಕಿತ್ಸಾ ಸೇವೆಗಳು">Focused Care Services</h2>
+            <p class="text-body-md max-prose">
+              Structured marma therapy sessions tailored to your physical comfort, mental calm, and daily vitality.
+            </p>
+          </div>
+          <a href="services.html" class="text-link-arrow">
+            <span data-i18n-kn="ಎಲ್ಲಾ ಸೇವೆಗಳನ್ನು ನೋಡಿ">Explore all services</span>
+            <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="grid-services">
+          <article class="service-card">
+            <div class="service-card-top">
+              <div class="icon-badge-lg" aria-hidden="true">
+                <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <path d="M12 8v8"/><path d="M8 12h8"/>
+                </svg>
+              </div>
+              <h3 class="text-title-lg" data-i18n-kn="ನೋವು ನಿರ್ವಹಣೆ">Pain Management</h3>
+              <p class="text-body-sm">
+                Targeted stimulation of musculoskeletal marma points to ease joint stiffness, back discomfort, and muscle tension.
+              </p>
+            </div>
+            <a href="services.html#pain-management" class="card-link" data-i18n-kn="ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ">Learn more</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card-top">
+              <div class="icon-badge-lg" aria-hidden="true">
+                <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="5" r="2.5"/>
+                  <path d="M12 8.5v5.5"/><path d="M7.5 11.5 12 10l4.5 1.5"/>
+                  <path d="M6 19c1.5-2.5 3.5-3.5 6-3.5s4.5 1 6 3.5"/>
+                  <path d="M4.5 19h15"/>
+                </svg>
+              </div>
+              <h3 class="text-title-lg" data-i18n-kn="ಮಾನಸಿಕ ಆರೋಗ್ಯ">Mental Health</h3>
+              <p class="text-body-sm">
+                Calming cranial and upper-body marma care designed to support emotional balance, stress relief, and restful sleep.
+              </p>
+            </div>
+            <a href="services.html#mental-health" class="card-link" data-i18n-kn="ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ">Learn more</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card-top">
+              <div class="icon-badge-lg" aria-hidden="true">
+                <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0z"/>
+                  <circle cx="12" cy="12" r="3"/>
+                </svg>
+              </div>
+              <h3 class="text-title-lg" data-i18n-kn="ಡಿಜಿಟಲ್ ಡಿಟಾಕ್ಸ್">Digital Detox</h3>
+              <p class="text-body-sm">
+                Restorative therapy for screen-induced eye fatigue, neck posture strain, and sensory overload.
+              </p>
+            </div>
+            <a href="services.html#digital-detox" class="card-link" data-i18n-kn="ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ">Learn more</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card-top">
+              <div class="icon-badge-lg" aria-hidden="true">
+                <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 21c-4.5-2.5-7-6.5-7-10.5 2.5 0 5 1 7 3.5 2-2.5 4.5-3.5 7-3.5 0 4-2.5 8-7 10.5z"/>
+                  <path d="M12 14c0-3.5-1.5-6.5-3.5-8.5 1.5-.5 2.5 0 3.5 1.5 1-1.5 2-2 3.5-1.5-2 2-3.5 5-3.5 8.5z"/>
+                </svg>
+              </div>
+              <h3 class="text-title-lg" data-i18n-kn="ತಡೆಗಟ್ಟುವ ಆರೋಗ್ಯ">Preventive Health</h3>
+              <p class="text-body-sm">
+                Periodic marma balancing and Ayurvedic routine guidance to maintain mobility, circulation, and resilience.
+              </p>
+            </div>
+            <a href="services.html#preventive-health" class="card-link" data-i18n-kn="ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ">Learn more</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Conditions We Support (Warm Cream Band) -->
+    <section class="band-cream section-py">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="text-headline-lg" data-i18n-kn="ನಾವು ಚಿಕಿತ್ಸೆ ನೀಡುವ ಪ್ರಮುಖ ಸಮಸ್ಯೆಗಳು">Conditions We Support</h2>
+          <p class="text-body-md max-prose">
+            Every care plan begins with an individual doctor consultation to understand your history and comfort.
+          </p>
+        </div>
+
+        <div class="grid-conditions">
+          <article class="condition-card">
+            <div class="icon-badge-md" aria-hidden="true">
+              <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="4.5" r="2"/>
+                <path d="M4.5 9.5 12 8.5l7.5 1"/><path d="M12 8.5V15"/><path d="M9.5 21 12 15l2.5 6"/>
+              </svg>
+            </div>
+            <div class="condition-copy">
+              <h3 class="text-title-md">Neck &amp; Shoulder Pain</h3>
+              <p class="text-body-sm">Support for cervical stiffness, frozen shoulder discomfort, and desk posture strain.</p>
+            </div>
+          </article>
+
+          <article class="condition-card">
+            <div class="icon-badge-md" aria-hidden="true">
+              <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="13" cy="4.5" r="1.8"/>
+                <path d="m10 21 2-6.5 2.5 2V21"/><path d="m9 11 3-3 3.5 3.5 2.5 1"/>
+              </svg>
+            </div>
+            <div class="condition-copy">
+              <h3 class="text-title-md">Knee Pain</h3>
+              <p class="text-body-sm">Gentle stimulation around Janu marma to support joint comfort and ease of movement.</p>
+            </div>
+          </article>
+
+          <article class="condition-card">
+            <div class="icon-badge-md" aria-hidden="true">
+              <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3v18"/><path d="M9 6h6"/><path d="M8.5 10h7"/><path d="M8.5 14h7"/><path d="M9 18h6"/>
+              </svg>
+            </div>
+            <div class="condition-copy">
+              <h3 class="text-title-md">Back Pain &amp; Sciatica</h3>
+              <p class="text-body-sm">Focused care along lumbar and lower-limb pathways to help relieve nerve and muscle tension.</p>
+            </div>
+          </article>
+
+          <article class="condition-card">
+            <div class="icon-badge-md" aria-hidden="true">
+              <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3a6 6 0 0 0-6 6c0 2.6 1.4 4.5 2.5 5.6V17a2 2 0 0 0 2 2H14a2 2 0 0 0 2-2v-1.2l1.8-.8c.6-.3.8-1 .5-1.6L17.5 12A6 6 0 0 0 12 3z"/>
+                <circle cx="11.5" cy="9.5" r="2"/>
+              </svg>
+            </div>
+            <div class="condition-copy">
+              <h3 class="text-title-md">Migraine &amp; Headache</h3>
+              <p class="text-body-sm">Soothing cranial marma touch aimed at reducing tension headaches and frequency of discomfort.</p>
+            </div>
+          </article>
+
+          <article class="condition-card">
+            <div class="icon-badge-md" aria-hidden="true">
+              <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
+              </svg>
+            </div>
+            <div class="condition-copy">
+              <h3 class="text-title-md">Paralysis Support</h3>
+              <p class="text-body-sm">Supportive neuromuscular marma therapy alongside ongoing medical rehabilitation.</p>
+            </div>
+          </article>
+
+          <article class="condition-card">
+            <div class="icon-badge-md" aria-hidden="true">
+              <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+              </svg>
+            </div>
+            <div class="condition-copy">
+              <h3 class="text-title-md">Stress &amp; Sleep Problems</h3>
+              <p class="text-body-sm">Restorative sessions to calm an overactive nervous system and encourage deeper rest.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. What is Marma Chikitsa? (Light Sage Band) -->
+    <section class="band-sage section-py">
+      <div class="container split-grid">
+        <div class="content-stack-lg">
+          <h2 class="text-headline-lg" data-i18n-kn="ಮರ್ಮ ಚಿಕಿತ್ಸೆ ಎಂದರೇನು?">What is Marma Chikitsa?</h2>
+          <p class="text-body-lg">
+            In Ayurveda, <em>Marma</em> refers to vital, sensitive anatomical junctions where muscles, ligaments, vessels, nerves, and bones meet. Classical Ayurvedic texts describe 107 marma points across the body.
+          </p>
+          <p class="text-body-md">
+            During Marma Chikitsa, the practitioner applies gentle, measured finger pressure and subtle rhythmic stimulation to selected points—aiming to ease discomfort, improve local circulation, and support natural healing without invasive procedures.
+          </p>
+          <div class="pt-1">
+            <a href="about-marma.html#diagram" class="btn btn-secondary btn-block-mobile">
+              <span data-i18n-kn="ಮರ್ಮ ಬಿಂದುಗಳ ನಕ್ಷೆ ನೋಡಿ">Explore Interactive Marma Diagram</span>
+              <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="diagram-card">
+          <svg viewBox="0 0 260 360" class="diagram-svg" role="img" aria-label="Body diagram illustrating key marma points">
+            <line x1="130" y1="28" x2="130" y2="330" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3" opacity="0.35"/>
+            <line x1="60" y1="100" x2="200" y2="100" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3" opacity="0.35"/>
+            <circle cx="130" cy="48" r="22" stroke="currentColor" stroke-width="1.75" fill="none"/>
+            <path d="M118 70 L118 82 L82 96 C72 100 66 112 62 135 L52 195 C50 202 58 205 62 198 L78 135 L86 122 L88 205 L78 320 C78 328 90 328 92 320 L112 225 L130 225 L148 225 L168 320 C170 328 182 328 182 320 L172 205 L174 122 L182 135 L198 198 C202 205 210 202 208 195 L198 135 C194 112 188 100 178 96 L142 82 L142 70" stroke="currentColor" stroke-width="1.75" fill="none" stroke-linejoin="round"/>
+            <circle class="marma-ripple" cx="130" cy="26" r="6"/>
+            <circle cx="130" cy="26" r="5" fill="#F58300" stroke="#17401C" stroke-width="1.5"/>
+            <text x="142" y="29" font-size="10.5" fill="#17401C" font-family="Inter, sans-serif" font-weight="500">Adhipati</text>
+
+            <circle class="marma-ripple delay-1" cx="130" cy="46" r="6"/>
+            <circle cx="130" cy="46" r="4.5" fill="#FFB300" stroke="#17401C" stroke-width="1.5"/>
+            <text x="158" y="49" font-size="10.5" fill="#17401C" font-family="Inter, sans-serif" font-weight="500">Sthapani</text>
+
+            <circle class="marma-ripple delay-2" cx="94" cy="96" r="6"/>
+            <circle cx="94" cy="96" r="5" fill="#CE4D15" stroke="#17401C" stroke-width="1.5"/>
+            <text x="20" y="92" font-size="10.5" fill="#17401C" font-family="Inter, sans-serif" font-weight="500">Amsa</text>
+
+            <circle class="marma-ripple delay-3" cx="130" cy="128" r="6"/>
+            <circle cx="130" cy="128" r="5.5" fill="#F58300" stroke="#17401C" stroke-width="1.5"/>
+            <text x="142" y="132" font-size="10.5" fill="#17401C" font-family="Inter, sans-serif" font-weight="500">Hridaya</text>
+
+            <circle class="marma-ripple delay-4" cx="130" cy="172" r="6"/>
+            <circle cx="130" cy="172" r="5" fill="#FFB300" stroke="#17401C" stroke-width="1.5"/>
+            <text x="142" y="176" font-size="10.5" fill="#17401C" font-family="Inter, sans-serif" font-weight="500">Nabhi</text>
+
+            <circle class="marma-ripple delay-1" cx="96" cy="264" r="6"/>
+            <circle cx="96" cy="264" r="5" fill="#CE4D15" stroke="#17401C" stroke-width="1.5"/>
+            <text x="36" y="268" font-size="10.5" fill="#17401C" font-family="Inter, sans-serif" font-weight="500">Janu</text>
+
+            <circle class="marma-ripple delay-2" cx="56" cy="196" r="6"/>
+            <circle cx="56" cy="196" r="4.5" fill="#F58300" stroke="#17401C" stroke-width="1.5"/>
+            <text x="8" y="216" font-size="10.5" fill="#17401C" font-family="Inter, sans-serif" font-weight="500">Kshipra</text>
+          </svg>
+          <p class="diagram-caption">
+            Illustrative map of key classical marma points (107 points described in Ayurveda)
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Doctor Section (Warm Cream Band) -->
+    <section id="doctor" class="band-cream section-py">
+      <div class="container split-doctor">
+        <div class="media-frame">
+          <img src="assets/images/dr-prashanth.jpg" alt="Dr. Prashanth D, BAMS, CCMC — Marma Chikitsa Specialist" class="doctor-img" width="896" height="1200">
+        </div>
+
+        <div class="content-stack-lg">
+          <div class="content-stack" style="gap: 6px;">
+            <span class="eyebrow">Consulting Physician</span>
+            <h2 class="text-headline-lg" data-i18n-kn="ಡಾ. ಪ್ರಶಾಂತ್ ಡಿ (BAMS, CCMC)">Dr. Prashanth D, BAMS, CCMC</h2>
+            <p class="text-title-md" style="color: var(--on-surface-variant);">Marma Chikitsa Specialist</p>
+          </div>
+          <p class="text-body-md max-prose">
+            Dr. Prashanth D practices classical Ayurvedic diagnosis combined with gentle Marma Chikitsa in Bengaluru. Every patient receives a calm, unhurried consultation to assess symptoms, medical history, and lifestyle factors before any therapy is recommended.
+          </p>
+          <div class="chip-row">
+            <span class="credential-chip">BAMS (Bachelor of Ayurvedic Medicine &amp; Surgery)</span>
+            <span class="credential-chip">CCMC (Certificate Course in Marma Chikitsa)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. How It Works (Light Sage Band) -->
+    <section class="band-sage section-py">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="text-headline-lg" data-i18n-kn="ಚಿಕಿತ್ಸಾ ಪ್ರಕ್ರಿಯೆ ಹೇಗೆ ನಡೆಯುತ್ತದೆ">How It Works</h2>
+          <p class="text-body-md">Four clear steps from booking to follow-up care.</p>
+        </div>
+
+        <div class="grid-steps">
+          <article class="step-card">
+            <div class="icon-badge-circle" aria-hidden="true">
+              <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
+              </svg>
+            </div>
+            <h3 class="text-title-lg">1. Book</h3>
+            <p class="text-body-sm">Choose a morning or evening slot (Mon–Sat) online, by phone, or via WhatsApp.</p>
+          </article>
+
+          <article class="step-card">
+            <div class="icon-badge-circle" aria-hidden="true">
+              <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/>
+                <path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"/>
+                <circle cx="20" cy="10" r="2"/>
+              </svg>
+            </div>
+            <h3 class="text-title-lg">2. Consultation</h3>
+            <p class="text-body-sm">Meet Dr. Prashanth D for a thorough evaluation of your pain, stress, or health goals.</p>
+          </article>
+
+          <article class="step-card">
+            <div class="icon-badge-circle" aria-hidden="true">
+              <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 21c-4.5-2.5-7-6.5-7-10.5 2.5 0 5 1 7 3.5 2-2.5 4.5-3.5 7-3.5 0 4-2.5 8-7 10.5z"/>
+                <path d="M12 14c0-3.5-1.5-6.5-3.5-8.5 1.5-.5 2.5 0 3.5 1.5 1-1.5 2-2 3.5-1.5-2 2-3.5 5-3.5 8.5z"/>
+              </svg>
+            </div>
+            <h3 class="text-title-lg">3. Therapy</h3>
+            <p class="text-body-sm">Receive gentle, targeted marma stimulation in a quiet, comfortable clinic setting.</p>
+          </article>
+
+          <article class="step-card">
+            <div class="icon-badge-circle" aria-hidden="true">
+              <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 2l4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/>
+                <path d="M7 22l-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/>
+              </svg>
+            </div>
+            <h3 class="text-title-lg">4. Follow-up</h3>
+            <p class="text-body-sm">Review comfort and progress with simple daily posture and routine guidance.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Clinic Timings (Warm Cream Band) -->
+    <section class="band-cream section-py">
+      <div class="container">
+        <div class="timings-card">
+          <div class="content-stack" style="gap: 8px;">
+            <h2 class="text-headline-md" data-i18n-kn="ಚಿಕಿತ್ಸಾಲಯದ ಸಮಯ">Clinic Timings</h2>
+            <p class="text-body-md">
+              Open Monday through Saturday with morning and evening consultation hours. Closed on Sundays.
+            </p>
+          </div>
+          <div class="timings-slots">
+            <div class="timing-slot">
+              <span class="timing-day">Mon – Sat · Morning</span>
+              <span class="timing-hours">10 AM – 1 PM</span>
+            </div>
+            <div class="timing-slot">
+              <span class="timing-day">Mon – Sat · Evening</span>
+              <span class="timing-hours">5 PM – 8 PM</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 9. Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h2 class="footer-title">Ayurviveka Marma Chikitsa Kendra</h2>
+        <p class="footer-kannada">ಆಯುರ್ವಿವೇಕ ಮರ್ಮ ಚಿಕಿತ್ಸಾ ಕೇಂದ್ರ</p>
+        <p class="footer-text">Live Life with Wisdom — Classical Ayurveda &amp; Marma Therapy in Bengaluru.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Address &amp; Contact</h3>
+        <p class="footer-text">Ayurviveka Marma Chikitsa Kendra, Bengaluru, Karnataka</p>
+        <a href="tel:+919187549118" class="footer-link tabular-nums">+91 91875 49118</a>
+        <a href="https://www.ayurviveka.com" class="footer-link" target="_blank" rel="noopener noreferrer">www.ayurviveka.com</a>
+        <button id="replay-intro" type="button" class="footer-replay-btn">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="5 3 19 12 5 21 5 3"/>
+          </svg>
+          <span>Replay Intro</span>
+        </button>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Clinic Location</h3>
+        <div class="footer-map-pill">
+          <div class="footer-map-left">
+            <svg class="icon icon-md text-burnt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+            </svg>
+            <span>Bengaluru Clinic Map</span>
+          </div>
+          <a href="contact.html#map" class="footer-map-link">View Map</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button (Tablet & Desktop) -->
+  <a href="https://wa.me/919187549118" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="whatsapp-fab">
+    <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <!-- Fixed Mobile Bottom Action Bar: Call, WhatsApp, Book -->
+  <nav aria-label="Quick clinic actions" class="mobile-bottom-bar">
+    <a href="tel:+919187549118" class="bar-action bar-call">
+      <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      <span>Call</span>
+    </a>
+    <a href="https://wa.me/919187549118" target="_blank" rel="noopener noreferrer" class="bar-action bar-whatsapp">
+      <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+      </svg>
+      <span>WhatsApp</span>
+    </a>
+    <a href="contact.html" class="bar-action bar-book">
+      <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
+      </svg>
+      <span>Book</span>
+    </a>
+  </nav>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
